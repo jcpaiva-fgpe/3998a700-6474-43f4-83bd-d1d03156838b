@@ -1,13 +1,4 @@
 {
-  empno: 4,
-  fname: 'ben',
-  lname: 'bradley',
-  role: 'manager',
-  departments: [
-    'legal'
-  ]
-}
-{
   empno: 2,
   fname: 'sunil',
   lname: 'chakraborty',
@@ -15,6 +6,15 @@
   departments: [
     'marketing',
     'finance'
+  ]
+}
+{
+  empno: 4,
+  fname: 'ben',
+  lname: 'bradley',
+  role: 'manager',
+  departments: [
+    'legal'
   ]
 }
 {
